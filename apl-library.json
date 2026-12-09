@@ -1,20 +1,20 @@
 {
-  "name": "milvus_lite",
-  "package": "milvus-lite",
-  "version": "1.0.0",
-  "title": "مكتبة milvus_lite — مكتبة milvus_lite للغة APL للغة APL",
-  "description": "مكتبة milvus_lite للغة APL. كلمات عربية للغة APL تلف حزمة milvus_lite.",
-  "entry": "milvus_lite_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "milvus-lite"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "milvus_lite"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-milvus_lite"
+ "name": "milvus_lite",
+ "package": "milvus-lite",
+ "version": "1.0.0",
+ "title": "مكتبة milvus_lite للغة APL",
+ "description": "مكتبة milvus_lite للغة APL. كلمات عربية للغة APL تلف حزمة milvus_lite.",
+ "entry": "milvus_lite_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "milvus-lite"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "milvus_lite"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-milvus_lite"
 }
